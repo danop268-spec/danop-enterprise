@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DANOP ENTERPRISE - Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">DANOP ENTERPRISE</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <p>We provide innovative solutions across multiple industries, ensuring quality and reliability.</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="images/cleaning-icon.png" alt="Cleaning Icon" class="service-icon">
+        <h3>Household Products</h3>
+        <p>Whiteboards, pens, erasers, cleaning solutions, and classroom furniture.</p>
+        <button class="btn" onclick="openModal('household')">Learn More</button>
+      </div>
+
+      <div class="service-card">
+        <img src="images/it-icon.png" alt="IT Icon" class="service-icon">
+        <h3>IT Services</h3>
+        <p>Networking, repairs, e-learning systems, teacher training, and computer supplies.</p>
+        <button class="btn" onclick="openModal('it')">Learn More</button>
+      </div>
+
+      <div class="service-card">
+        <img src="images/stationery-icon.png" alt="Stationery Icon" class="service-icon">
+        <h3>Stationery Supply</h3>
+        <p>Office stationery, notice boards, inks, toners, and copier supplies.</p>
+        <button class="btn" onclick="openModal('stationery')">Learn More</button>
+      </div>
+
+      <div class="service-card">
+        <img src="images/networking-icon.png" alt="Networking Icon" class="service-icon">
+        <h3>Networking Equipment</h3>
+        <p>Printers, copiers, duplicators, and scalable enterprise hardware.</p>
+        <button class="btn" onclick="openModal('networking')">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Structure -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 DANOP ENTERPRISE</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
